@@ -1,16 +1,19 @@
-## Hi there 👋
+## Hey there 👋  
+I'm Tan Minh, a software engineer based in Vietnam.  
+I mostly work on full-stack development — building web and mobile applications with the MERN stack and React Native.  
+I also dive deep into Artificial Intelligence research, specifically working with Automatic Speech Recognition models and deep learning.  
+This is a profile where I upload my personal projects, academic research, and things I'm currently working on.  
+Everything here is built with a strong focus on clean code principles, reusability, and standard Git flow.  
 
-<!--
-**TanMinhh/TanMinhh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
+## Tools & Tech  
+MongoDB, Express.js, React, Node.js, Java(SpringBoot), Python(Flask, Django), MySQL, C++
+React Native for mobile applications  
+Python, Whisper, and MossFormer2 for AI/ASR  
+Git, Jira, Bitbucket, Window server management, and network troubleshooting  
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+## A Bit About Me  
+I am a competitive gamer enjoying titles like Teamfight Tactics, League of Legends  
+I previously built a startup project called Safier Accessories for pet and senior safety  
+I like building systems that are robust, highly maintainable, and logically sound
