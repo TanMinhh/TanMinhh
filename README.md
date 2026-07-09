@@ -7,7 +7,7 @@ Everything here is built with a strong focus on clean code principles, reusabili
 
 ---
 ## Tools & Tech  
-MongoDB, Express.js, React, Node.js, Java(SpringBoot), Python(Flask, Django), MySQL, C++
+MongoDB, Express.js, React, Node.js, Java(SpringBoot), Python(Flask, Django), MySQL, C++  
 React Native for mobile applications  
 Python, Whisper, and MossFormer2 for AI/ASR  
 Git, Jira, Bitbucket, Window server management, and network troubleshooting  
